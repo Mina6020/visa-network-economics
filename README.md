@@ -1,5 +1,14 @@
 # Visa | Investment research memorandum
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+FY2025 operating income times assumed EV/EBIT multiples. See the memo for the historical source and limits.
+
+[Calculation code](analysis.py)
+
+
 **Research date** December 2026 · **Financial base** FY2025, September year end · **Status** Historical analysis.
 
 ## Investment question
