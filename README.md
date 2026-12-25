@@ -35,3 +35,13 @@ Competing payment methods and pricing pressure could slow net revenue growth. Re
 
 ## Source
 [Visa FY2025 annual report](https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf) — financial highlights and consolidated statements. Figures in US dollars. Educational research exercise.
+
+## Research interpretation
+
+**Working view.** Network scale supports margins, while incentives and legal costs can change the economics retained by shareholders.
+
+**Evidence and calculation.** FY2025 GAAP operating income was 23.994bn, versus adjusted operating income of 27.094bn. At an assumed 20 times, the adjusted basis gives 541.9bn of EV and the GAAP basis gives 479.9bn.
+
+**Counterargument.** Adjusted figures may exclude costs that still matter economically. The multiple is assumed, and EV is not equity value.
+
+**Decision and monitoring.** Revisit if incentives grow faster than gross revenue or recurring adjustments undermine the normalized margin.
